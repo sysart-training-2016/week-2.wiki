@@ -1,2 +1,2 @@
-1. [Ant](ant)
-1. [SBT](sbt)
+1. [ant](ant)
+1. [sbt](sbt)
